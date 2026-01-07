@@ -1,0 +1,125 @@
+1.Project Category:
+    Rule-Based Chatbot using Python
+
+2. Project Title:
+    Rule-Based Python Chatbot
+
+3.Group ID:
+    114
+
+3.Team Name:
+    CodeARN
+
+2. Student Details:
+
+Member 1:
+    Name: M.Ammar Tariq
+    Roll No: 12675
+    Section: Kaiser
+
+Member 2:
+    Name: Rayyan Bashir
+    Roll No: 12913
+    Section: Kaiser
+
+Member 3:
+    Name: Naveed Ahmed
+    Roll No: 12718
+    Section: Kaiser
+
+
+Project Description:
+
+    This project is a Smart Rule-Based Chatbot developed using Python and Tkinter GUI.
+    The chatbot can communicate with users in English and Roman Urdu, answer daily-life questions, show date, time, day, and year, and generate short and long essays on common topics.
+    The chatbot uses keyword-based matching, typing animation, and a clean graphical interface similar to modern chat applications.
+
+
+🔧 Installation / Run Instructions:
+
+1.Make sure Python 3.14.2 is installed on the system.
+2.Open Visual Studio Code (VS Code) or any other code editor that you use.
+3.Copy paste the project file (chatbot.py) in your code editor.
+4.Save the file.
+5.Open the VS Code terminal.
+6.Run the program using the command:
+    python chatbot.py
+7.A GUI window opens automatically in the center of the screen
+8.Type menu to see available options.
+9.Chat freely with Chatbot
+10.Type bye to exit the chatbot.
+
+
+⚙️ Features Implemented
+
+The following features are implemented in this project:
+
+✅ Core Features
+    Rule-based chatbot (no internet required)
+    English + Roman Urdu support
+    Keyword-based smart responses
+    Engaging fallback responses instead of “Sorry”
+
+✅ GUI Features
+    Centered window on launch
+
+    Chat bubbles:
+        User messages → Right side
+        Bot messages → Left side
+
+    Input box:
+        Placeholder text: “How can I help you?”
+        Send button disabled while bot is typing
+
+✅ Date & Time System
+
+    Current time (12-hour format)
+    Current date
+    Current day name
+    Current year
+
+✅ Essay Writing System
+
+    Normal essays
+    Short essays (paragraphs)
+    Long / detailed essays
+    Writing animation while essay is generated
+
+✅ Smart Error Handling
+
+    No terminal crashes
+    Safe Tkinter callbacks
+    Prevents widget access after closing
+    Smooth typing animation without text distortion
+
+👥 Individual Contributions
+
+This project was developed by three members, and contributions are divided as follows:
+
+👤 Member 1: Ammar Tariq
+    Idea and planning of the chatbot
+    Core chatbot logic
+    Keyword matching system
+    Overall project integration
+    Testing and debugging
+    Typing / writing animation
+    Final code optimization
+
+👤 Member 2: Rayyan Bqshir
+
+    Short Essay writing system 
+    Long Essay writing system 
+    Searching Essay topics
+    Content creation
+
+👤 Member 3: Naveed Ahmed
+
+    Date, time, day, and year feature
+    Menu system design
+    Testing essay responses
+
+
+Conclusion:
+
+This project successfully demonstrates how a rule-based chatbot can be enhanced with a modern GUI, essay writing capability, and smart user interaction without using AI or internet services.
+The project is suitable for educational purposes, beginner AI concepts, and Python GUI learning.
